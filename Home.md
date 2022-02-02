@@ -7,13 +7,15 @@
    
 
 ## IDENTIFY ALL THE FUNCTIONS WHICH ARE RELAVENT TO THE NEED.
-|SL NO|OBJECTIVES|
+|SL NO|FUNCTIONS|
 |-----|----------|
 |1| sensing the size of nut and bolt.|
 |2| sending the nuts bolts and keys to assigned container.|
 |3|indicate process completion.|
 
 ## IDENTIFY THE FUNCTION WHICH ARE DIVERSE IN TEAM.
+|SL NO|FUNCTIONS|
+|-----|---------|
 |1| sensing the size of materials.|
 |2| indicate the project completion.|
 ![image](https://user-images.githubusercontent.com/97437849/152109187-58a78e4a-b359-42de-8d18-4f8b2860bcc3.png)
